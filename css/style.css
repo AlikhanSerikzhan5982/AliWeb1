@@ -1,0 +1,165 @@
+/* =========================
+   Global layout
+   ========================= */
+body{
+    margin:0;
+    font-family:sans-serif;
+    /* Leave space for the fixed header */
+    padding-top:54px;
+    box-sizing:border-box;
+}
+
+/* =========================
+   Header + Navigation
+   ========================= */
+header{
+    position:fixed;
+    top:0;
+    left:0;
+    right:0;
+
+    height:44px;
+    display:flex;
+    align-items:center;
+
+    padding:0 12px;
+    box-sizing:border-box;
+
+    background-color:#3b2a78;
+    border:none;
+    z-index:10000;
+}
+
+header img.profile-img{
+    height:34px;
+    width:auto;
+    border-radius:0;
+    margin-right:10px;
+}
+
+header nav ul{
+    list-style:none;
+    margin:0;
+    padding:0;
+    display:flex;
+    align-items:stretch;
+}
+
+header nav li{
+    margin:0 0 0 18px;
+    position:relative;
+}
+
+header nav a{
+    display:block;
+    padding:0 2px;
+    line-height:44px;
+    text-decoration:none;
+    font-size:18px;
+    color:#ffffff;
+}
+
+header nav a:hover{
+    opacity:0.9;
+}
+
+/* =========================
+   Click Dropdown Menus
+   ========================= */
+header nav li.dropdown .submenu{
+    display:none;
+    position:absolute;
+    top:44px;          /* directly under header */
+    left:0;
+
+    min-width:160px;
+    padding:6px 0;
+    margin:0;
+
+    background:#3b2a78;
+    border:1px solid rgba(255,255,255,0.25);
+    box-shadow:0 8px 18px rgba(0,0,0,0.25);
+
+    z-index:99999;
+}
+
+header nav li.dropdown .submenu li{
+    margin:0;
+}
+
+header nav li.dropdown .submenu a{
+    display:block;
+    padding:8px 14px;
+    line-height:1.2;
+    font-size:16px;
+    color:#ffffff;
+    white-space:nowrap;
+}
+
+header nav li.dropdown .submenu a:hover{
+    background:rgba(255,255,255,0.15);
+}
+
+header nav li.dropdown.open .submenu{
+    display:block;
+}
+
+/* =========================
+   Page Sections
+   ========================= */
+section {
+    height: 100vh;
+    border: 1px solid black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: left;
+    color: #483D8B;
+
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+#hero .profile-img {
+    width: 400px;
+    border-radius: 50%;
+}
+
+footer {
+    text-align: center;
+    padding: 50px;
+}
+
+#hero h1 {
+    font-size: 4em;
+}
+
+section h2 {
+    font-size: 3.5em;
+}
+
+section h3 {
+    font-size: 2.5em;
+}
+
+#hero {
+    background-image: linear-gradient(rgba(255,255,255,0.75),rgba(255,255,255,0.20)), url('../images/Rainbow.JPG');
+    text-shadow: black -1px -1px;
+}
+
+#about {
+    background-image: linear-gradient(rgba(255,255,255,0.75),rgba(255,255,255,0.20)), url('../images/HumberNorth.jpg');
+    text-shadow: black -1px -1px;
+}
+
+#contact {
+    background-image: linear-gradient(rgba(255,255,255,0.75),rgba(255,255,255,0.20)), url('../images/HumberNorth3.jpg');
+    text-shadow: black -1px -1px;
+}
+
+
+body.file-manager-page {
+    padding-top: 54px;
+}
